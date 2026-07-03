@@ -1,0 +1,42 @@
+package application;
+
+import model.Colour;
+import model.player.Player;
+import javafx.fxml.FXML;
+import javafx.scene.control.Alert;
+import javafx.scene.control.Alert.AlertType;
+import javafx.scene.control.TextField;
+
+public class Controller {
+	
+
+    @FXML
+    private TextField nameField;  // Bind the TextField to the controller
+
+    @FXML
+    private void handleStartGame() {
+        String playerName = nameField.getText().trim();  // Get the text from the field
+
+        if (!playerName.isEmpty()) {
+            // Create the player with the entered name
+            Player humanPlayer = new Player(playerName, Colour.YELLOW);
+            // Create CPU players
+            Player cpu1 = new Player("CPU Red", Colour.RED);
+            Player cpu2 = new Player("CPU Blue", Colour.BLUE);
+            Player cpu3 = new Player("CPU Green", Colour.YELLOW);
+
+            // Print to confirm
+            System.out.println("Player Name: " + humanPlayer);
+            System.out.println("CPU Players: " + cpu1 + ", " + cpu2 + ", " + cpu3);
+
+            // TODO: Pass to game logic and move to game scene
+        } else {
+            // Show an alert if the name is empty
+            Alert alert = new Alert(AlertType.ERROR);
+            alert.setTitle("Name Required");
+            alert.setHeaderText("You must enter a name to play!");
+            alert.setContentText("Please enter a name and try again.");
+            alert.showAndWait();
+        }
+    }
+}

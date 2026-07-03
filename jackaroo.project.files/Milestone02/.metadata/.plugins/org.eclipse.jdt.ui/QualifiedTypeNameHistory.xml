@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+<fullyQualifiedTypeName name="model.Colour"/>
+<fullyQualifiedTypeName name="model.player.Player"/>
+<fullyQualifiedTypeName name="engine.GameManager"/>
+<fullyQualifiedTypeName name="exception.IllegalSwapException"/>
+<fullyQualifiedTypeName name="model.card.Card"/>
+<fullyQualifiedTypeName name="exception.InvalidCardException"/>
+<fullyQualifiedTypeName name="exception.GameException"/>
+<fullyQualifiedTypeName name="engine.board.SafeZone"/>
+<fullyQualifiedTypeName name="exception.CannotDiscardException"/>
+<fullyQualifiedTypeName name="java.util.Random"/>
+<fullyQualifiedTypeName name="exception.CannotFieldException"/>
+<fullyQualifiedTypeName name="exception.ActionException"/>
+<fullyQualifiedTypeName name="exception.InvalidMarbleException"/>
+<fullyQualifiedTypeName name="java.util.ArrayList"/>
+<fullyQualifiedTypeName name="model.player.Marble"/>
+<fullyQualifiedTypeName name="java.util.Collections"/>
+<fullyQualifiedTypeName name="engine.board.BoardManager"/>
+<fullyQualifiedTypeName name="engine.board.Board"/>
+<fullyQualifiedTypeName name="engine.Game"/>
+<fullyQualifiedTypeName name="exception.IllegalMovementException"/>
+<fullyQualifiedTypeName name="exception.IllegalDestroyException"/>
+</qualifiedTypeNameHistroy>

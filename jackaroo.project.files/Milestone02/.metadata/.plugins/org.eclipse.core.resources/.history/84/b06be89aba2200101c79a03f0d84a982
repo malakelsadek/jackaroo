@@ -1,0 +1,47 @@
+package model.player;
+
+import java.util.ArrayList;
+import java.util.Collections;
+
+import engine.board.BoardManager;
+import exception.ActionException;
+import exception.GameException;
+import exception.InvalidCardException;
+import exception.InvalidMarbleException;
+import model.Colour;
+import model.card.Card;
+
+public class CPU extends Player {
+    
+    private final BoardManager boardManager;
+
+    public CPU(String name, Colour colour, BoardManager boardManager) {
+        super(name, colour);
+        this.boardManager = boardManager;
+    }
+
+    // methods 
+    
+    @Override
+    public void play() throws GameException {
+        if (getSelectedCard() == null) { // step 1, check if a card is selected
+            throw new InvalidCardException("No card selected.");
+        }
+       
+        if (!getSelectedCard().validateMarbleSize(getMarbles())) { // step 2; validate the no of selected marbles
+            throw new InvalidMarbleException("Invalid number of marbles selected.");
+        }
+        
+        if (!getSelectedCard().validateMarbleColours(getMarbles())) { // step 3, validate the colour of selected marbles
+            throw new InvalidMarbleException("Invalid marble colors selected.");
+        }
+        
+        try { // step 4, do action
+            getSelectedCard().act(getMarbles());
+        } catch (ActionException e) {
+            throw e;
+        }
+    }
+
+
+}

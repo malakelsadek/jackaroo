@@ -1,0 +1,413 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x6b24bcff, pid=28200, tid=14092
+#
+# JRE version: Java(TM) SE Runtime Environment (8.0_31-b13) (build 1.8.0_31-b13)
+# Java VM: Java HotSpot(TM) Client VM (25.31-b07 mixed mode windows-x86 )
+# Problematic frame:
+# C  [igd12um32xel.dll+0x21bcff]
+#
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+# If you would like to submit a bug report, please visit:
+#   http://bugreport.java.com/bugreport/crash.jsp
+# The crash happened outside the Java Virtual Machine in native code.
+# See problematic frame for where to report the bug.
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x44fde800):  JavaThread "QuantumRenderer-0" daemon [_thread_in_native, id=14092, stack(0x45490000,0x454e0000)]
+
+siginfo: ExceptionCode=0xc0000005, reading address 0x000005d8
+
+Registers:
+EAX=0x00000000, EBX=0x00000000, ECX=0x00000000, EDX=0x00000001
+ESP=0x454daf70, EBP=0x454daf88, ESI=0x00000003, EDI=0x000ee730
+EIP=0x6b24bcff, EFLAGS=0x00010293
+
+Top of Stack: (sp=0x454daf70)
+0x454daf70:   000ee730 00000003 454dba48 00000000
+0x454daf80:   00000000 00000000 454dba40 6b1a8d42
+0x454daf90:   5a3347f2 000ee730 454dd8c0 00000000
+0x454dafa0:   00000000 00000000 00000000 00000001
+0x454dafb0:   00000120 0000ffff 77743fa4 80004005
+0x454dafc0:   00690000 00000000 00000000 80000000
+0x454dafd0:   00003fff 00000064 454daff0 764b33cb
+0x454dafe0:   0000000c 454dafec 454db768 000001f9 
+
+Instructions: (pc=0x6b24bcff)
+0x6b24bcdf:   05 00 00 13 8b 7c 03 00 00 03 bb 18 01 00 00 8b
+0x6b24bcef:   c7 13 8b 1c 01 00 00 8b d1 5f 5e 5b 8b e5 5d c3
+0x6b24bcff:   8b bb d8 05 00 00 03 bb 78 03 00 00 8b 83 dc 05
+0x6b24bd0f:   00 00 13 83 7c 03 00 00 03 bb 18 01 00 00 53 13 
+
+
+Register to memory mapping:
+
+EAX=0x00000000 is an unknown value
+EBX=0x00000000 is an unknown value
+ECX=0x00000000 is an unknown value
+EDX=0x00000001 is an unknown value
+ESP=0x454daf70 is pointing into the stack for thread: 0x44fde800
+EBP=0x454daf88 is pointing into the stack for thread: 0x44fde800
+ESI=0x00000003 is an unknown value
+EDI=0x000ee730 is an unknown value
+
+
+Stack: [0x45490000,0x454e0000],  sp=0x454daf70,  free space=299k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [igd12um32xel.dll+0x21bcff]
+C  [igd12um32xel.dll+0x178d42]
+C  [igd12um32xel.dll+0x1ab250]
+C  [igd12um32xel.dll+0x1704bc]
+C  [igd12um32xel.dll+0x10fe15]
+C  [igd12um32xel.dll+0x6ca86]
+C  [igd12um32xel.dll+0x2bf0f0]
+C  [D3D12Core.dll+0x747e5]
+C  [D3D12Core.dll+0x6b957]
+C  [D3D12Core.dll+0x6a9fd]
+C  [D3D12Core.dll+0x6a912]
+C  [D3D12Core.dll+0x6a8c4]
+C  [d3d12.dll+0x3aae]
+C  [D3D12Core.dll+0x6ab99]
+C  [D3D12Core.dll+0x6a912]
+C  [D3D12Core.dll+0x6a8c4]
+C  [d3d12.dll+0x3aae]
+C  [D3D12Core.dll+0x8c081]
+C  [D3D12Core.dll+0x8a338]
+C  [D3D12Core.dll+0x8a110]
+C  [d3d9on12.dll+0x4a861]
+C  [d3d9on12.dll+0x4a896]
+C  [d3d9on12.dll+0x4a5f5]
+C  [d3d9on12.dll+0x497ec]
+C  [d3d9on12.dll+0x49d44]
+C  [d3d9on12.dll+0x1bf49]
+C  [d3d9on12.dll+0x799ba]
+C  [d3d9on12.dll+0x1ca0a]
+C  [d3d9on12.dll+0x78f2e]
+C  [d3d9.dll+0x3f4d1]
+C  [d3d9.dll+0x3e7f4]
+C  [d3d9.dll+0x65b4f]
+C  [d3d9.dll+0x4ab55]
+C  [d3d9.dll+0x4a26e]
+C  [d3d9.dll+0x4990d]
+C  [prism_d3d.dll+0xaf11]
+
+Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
+J 1299  com.sun.prism.d3d.D3DResourceFactory.nCreateTexture(JIIZIII)J (0 bytes) @ 0x02834b4b [0x02834ae0+0x6b]
+J 1322 C1 com.sun.prism.d3d.D3DResourceFactory.createTexture(Lcom/sun/prism/PixelFormat;Lcom/sun/prism/Texture$Usage;Lcom/sun/prism/Texture$WrapMode;II)Lcom/sun/prism/d3d/D3DTexture; (220 bytes) @ 0x02838f40 [0x02838e20+0x120]
+J 1321 C1 com.sun.prism.d3d.D3DResourceFactory.createTexture(Lcom/sun/prism/PixelFormat;Lcom/sun/prism/Texture$Usage;Lcom/sun/prism/Texture$WrapMode;II)Lcom/sun/prism/Texture; (12 bytes) @ 0x02838c00 [0x02838bc0+0x40]
+J 1334 C1 com.sun.prism.impl.BaseResourceFactory.createTexture(Lcom/sun/prism/Image;Lcom/sun/prism/Texture$Usage;Lcom/sun/prism/Texture$WrapMode;)Lcom/sun/prism/Texture; (62 bytes) @ 0x0283ca7c [0x0283ca20+0x5c]
+J 1331 C1 com.sun.prism.impl.BaseResourceFactory.getCachedTexture(Lcom/sun/prism/Image;Lcom/sun/prism/Texture$WrapMode;)Lcom/sun/prism/Texture; (348 bytes) @ 0x0283b630 [0x0283b2e0+0x350]
+J 1328 C1 com.sun.javafx.sg.prism.NGImageView.renderContent(Lcom/sun/prism/Graphics;)V (248 bytes) @ 0x0283a540 [0x0283a300+0x240]
+J 1234 C1 com.sun.javafx.sg.prism.NGNode.doRender(Lcom/sun/prism/Graphics;)V (473 bytes) @ 0x0281e608 [0x0281e260+0x3a8]
+J 1278 C1 com.sun.javafx.sg.prism.NGImageView.doRender(Lcom/sun/prism/Graphics;)V (24 bytes) @ 0x0282f8a8 [0x0282f850+0x58]
+J 1171 C1 com.sun.javafx.sg.prism.NGNode.render(Lcom/sun/prism/Graphics;)V (38 bytes) @ 0x0280e318 [0x0280e2a0+0x78]
+J 1183 C1 com.sun.javafx.sg.prism.NGGroup.renderContent(Lcom/sun/prism/Graphics;)V (436 bytes) @ 0x02810608 [0x028102f0+0x318]
+j  com.sun.javafx.sg.prism.NGRegion.renderContent(Lcom/sun/prism/Graphics;)V+111
+J 1234 C1 com.sun.javafx.sg.prism.NGNode.doRender(Lcom/sun/prism/Graphics;)V (473 bytes) @ 0x0281e608 [0x0281e260+0x3a8]
+J 1171 C1 com.sun.javafx.sg.prism.NGNode.render(Lcom/sun/prism/Graphics;)V (38 bytes) @ 0x0280e318 [0x0280e2a0+0x78]
+j  com.sun.javafx.tk.quantum.ViewPainter.doPaint(Lcom/sun/prism/Graphics;Lcom/sun/javafx/sg/prism/NodePath;)V+201
+j  com.sun.javafx.tk.quantum.ViewPainter.paintImpl(Lcom/sun/prism/Graphics;)V+975
+j  com.sun.javafx.tk.quantum.PresentingPainter.run()V+290
+j  java.util.concurrent.Executors$RunnableAdapter.call()Ljava/lang/Object;+4
+j  java.util.concurrent.FutureTask.runAndReset()Z+47
+j  com.sun.javafx.tk.RenderJob.run()V+1
+j  java.util.concurrent.ThreadPoolExecutor.runWorker(Ljava/util/concurrent/ThreadPoolExecutor$Worker;)V+95
+j  java.util.concurrent.ThreadPoolExecutor$Worker.run()V+5
+j  com.sun.javafx.tk.quantum.QuantumRenderer$PipelineRunnable.run()V+8
+j  java.lang.Thread.run()V+11
+v  ~StubRoutines::call_stub
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x4d806800 JavaThread "Prism Font Disposer" daemon [_thread_blocked, id=26440, stack(0x4ef40000,0x4ef90000)]
+  0x4504e800 JavaThread "Thread-3" daemon [_thread_in_native, id=10288, stack(0x4d640000,0x4d690000)]
+  0x45029400 JavaThread "JavaFX-Launcher" [_thread_blocked, id=8596, stack(0x4d6d0000,0x4d720000)]
+  0x45007000 JavaThread "JavaFX Application Thread" [_thread_blocked, id=22168, stack(0x491b0000,0x49200000)]
+  0x45006400 JavaThread "Thread-1" daemon [_thread_blocked, id=9764, stack(0x49120000,0x49170000)]
+=>0x44fde800 JavaThread "QuantumRenderer-0" daemon [_thread_in_native, id=14092, stack(0x45490000,0x454e0000)]
+  0x44eb6400 JavaThread "Service Thread" daemon [_thread_blocked, id=8240, stack(0x45370000,0x453c0000)]
+  0x44e99800 JavaThread "C1 CompilerThread0" daemon [_thread_blocked, id=3756, stack(0x452e0000,0x45330000)]
+  0x44e98800 JavaThread "Attach Listener" daemon [_thread_blocked, id=21808, stack(0x45250000,0x452a0000)]
+  0x44e96800 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=28660, stack(0x451c0000,0x45210000)]
+  0x44e65000 JavaThread "Finalizer" daemon [_thread_blocked, id=31676, stack(0x45130000,0x45180000)]
+  0x44e60400 JavaThread "Reference Handler" daemon [_thread_blocked, id=1808, stack(0x450a0000,0x450f0000)]
+  0x0249c000 JavaThread "main" [_thread_blocked, id=30124, stack(0x02390000,0x023e0000)]
+
+Other Threads:
+  0x025cb400 VMThread [stack: 0x44e10000,0x44e60000] [id=19784]
+  0x44ebb800 WatcherThread [stack: 0x45400000,0x45450000] [id=13936]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap:
+ def new generation   total 233856K, used 4460K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   2% used [0x04600000, 0x04a5b060, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193113K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257e6770, 0x257e6800, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+
+Card table byte_map: [0x44600000,0x44810000] byte_map_base: 0x445dd000
+
+Polling page: 0x00a30000
+
+CodeCache: size=32768Kb used=2553Kb max_used=2553Kb free=30214Kb
+ bounds [0x025d0000, 0x02850000, 0x045d0000]
+ total_blobs=1768 nmethods=1374 adapters=325
+ compilation: enabled
+
+Compilation events (10 events):
+Event: 10.907 Thread 0x44e99800 1378  s          com.sun.javafx.font.PrismFontFactory::getFontFactory (232 bytes)
+Event: 10.907 Thread 0x44e99800 nmethod 1378 0x0284dac8 code [0x0284dc10, 0x0284df20]
+Event: 11.109 Thread 0x44e99800 1379             com.sun.javafx.font.PrismFontFactory::isLCDTextSupported (4 bytes)
+Event: 11.109 Thread 0x44e99800 nmethod 1379 0x0284e008 code [0x0284e100, 0x0284e190]
+Event: 11.109 Thread 0x44e99800 1380             com.sun.javafx.font.CompositeStrike::getAAMode (18 bytes)
+Event: 11.109 Thread 0x44e99800 nmethod 1380 0x0284e1c8 code [0x0284e2d0, 0x0284e39c]
+Event: 11.110 Thread 0x44e99800 1381             com.sun.javafx.geom.transform.BaseTransform::getMzt (2 bytes)
+Event: 11.110 Thread 0x44e99800 nmethod 1381 0x0284e448 code [0x0284e540, 0x0284e5c0]
+Event: 11.132 Thread 0x44e99800 1382             com.sun.javafx.geom.transform.GeneralTransform3D::updateState (196 bytes)
+Event: 11.132 Thread 0x44e99800 nmethod 1382 0x0284e608 code [0x0284e750, 0x0284eb20]
+
+GC Heap History (10 events):
+Event: 11.057 GC heap before
+{Heap before GC invocations=49 (full 37):
+ def new generation   total 233856K, used 4460K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   2% used [0x04600000, 0x04a5b038, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193067K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257dac98, 0x257dae00, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+Event: 11.069 GC heap after
+Heap after GC invocations=50 (full 38):
+ def new generation   total 233856K, used 0K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   0% used [0x04600000, 0x04600000, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193113K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257e6650, 0x257e6800, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+}
+Event: 11.296 GC heap before
+{Heap before GC invocations=50 (full 38):
+ def new generation   total 233856K, used 4460K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   2% used [0x04600000, 0x04a5b038, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193113K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257e6650, 0x257e6800, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+Event: 11.306 GC heap after
+Heap after GC invocations=51 (full 39):
+ def new generation   total 233856K, used 0K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   0% used [0x04600000, 0x04600000, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193160K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257f2008, 0x257f2200, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+}
+Event: 11.514 GC heap before
+{Heap before GC invocations=51 (full 39):
+ def new generation   total 233856K, used 4460K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   2% used [0x04600000, 0x04a5b3a8, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193160K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257f2008, 0x257f2200, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+Event: 11.522 GC heap after
+Heap after GC invocations=52 (full 40):
+ def new generation   total 233856K, used 0K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   0% used [0x04600000, 0x04600000, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193020K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257cf3c0, 0x257cf400, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+}
+Event: 11.779 GC heap before
+{Heap before GC invocations=52 (full 40):
+ def new generation   total 233856K, used 4460K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   2% used [0x04600000, 0x04a5b3a8, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193020K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257cf3c0, 0x257cf400, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+Event: 11.787 GC heap after
+Heap after GC invocations=53 (full 41):
+ def new generation   total 233856K, used 0K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   0% used [0x04600000, 0x04600000, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193067K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257dadb8, 0x257dae00, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+}
+Event: 12.032 GC heap before
+{Heap before GC invocations=53 (full 41):
+ def new generation   total 233856K, used 4460K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   2% used [0x04600000, 0x04a5b038, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193067K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257dadb8, 0x257dae00, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+Event: 12.042 GC heap after
+Heap after GC invocations=54 (full 42):
+ def new generation   total 233856K, used 0K [0x04600000, 0x143c0000, 0x19b50000)
+  eden space 207872K,   0% used [0x04600000, 0x04600000, 0x11100000)
+  from space 25984K,   0% used [0x11100000, 0x11100000, 0x12a60000)
+  to   space 25984K,   0% used [0x12a60000, 0x12a60000, 0x143c0000)
+ tenured generation   total 519620K, used 193113K [0x19b50000, 0x396c1000, 0x44600000)
+   the space 519620K,  37% used [0x19b50000, 0x257e6770, 0x257e6800, 0x396c1000)
+ Metaspace       used 9490K, capacity 9926K, committed 9984K, reserved 10624K
+}
+
+Deoptimization events (0 events):
+No events
+
+Internal exceptions (10 events):
+Event: 5.498 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06cde1c8) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.498 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06cdfca0) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.498 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06ce1a38) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.498 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06ce3730) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.499 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06ce5608) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.499 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06ce72f0) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.499 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06cef7b8) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.500 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06cfc2b0) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.500 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06cff888) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+Event: 5.500 Thread 0x45007000 Exception <a 'java/security/PrivilegedActionException'> (0x06d00e48) thrown at [C:\re\workspace\8-2-build-windows-i586-cygwin\jdk8u31\2394\hotspot\src\share\vm\prims\jvm.cpp, line 1312]
+
+Events (10 events):
+Event: 11.057 Executing VM operation: GenCollectFull
+Event: 11.069 Executing VM operation: GenCollectFull done
+Event: 11.296 Executing VM operation: GenCollectFull
+Event: 11.306 Executing VM operation: GenCollectFull done
+Event: 11.514 Executing VM operation: GenCollectFull
+Event: 11.522 Executing VM operation: GenCollectFull done
+Event: 11.779 Executing VM operation: GenCollectFull
+Event: 11.787 Executing VM operation: GenCollectFull done
+Event: 12.032 Executing VM operation: GenCollectFull
+Event: 12.042 Executing VM operation: GenCollectFull done
+
+
+Dynamic libraries:
+0x00f50000 - 0x00f80000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\bin\javaw.exe
+0x776b0000 - 0x7786b000 	C:\windows\SYSTEM32\ntdll.dll
+0x76490000 - 0x76580000 	C:\windows\System32\KERNEL32.DLL
+0x76140000 - 0x763ee000 	C:\windows\System32\KERNELBASE.dll
+0x76f70000 - 0x76fee000 	C:\windows\System32\ADVAPI32.dll
+0x765b0000 - 0x76677000 	C:\windows\System32\msvcrt.dll
+0x75f80000 - 0x76003000 	C:\windows\System32\sechost.dll
+0x752e0000 - 0x75399000 	C:\windows\System32\RPCRT4.dll
+0x75c50000 - 0x75e1b000 	C:\windows\System32\USER32.dll
+0x76590000 - 0x765aa000 	C:\windows\System32\win32u.dll
+0x76ed0000 - 0x76ef3000 	C:\windows\System32\GDI32.dll
+0x77000000 - 0x770ed000 	C:\windows\System32\gdi32full.dll
+0x770f0000 - 0x77175000 	C:\windows\System32\msvcp_win.dll
+0x75160000 - 0x75270000 	C:\windows\System32\ucrtbase.dll
+0x74e80000 - 0x750af000 	C:\windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.3912_none_85b4cd13f7b13c84\COMCTL32.dll
+0x76110000 - 0x76135000 	C:\windows\System32\IMM32.DLL
+0x74530000 - 0x74609000 	C:\Program Files\Windhawk\Engine\1.5.1_1\32\windhawk.dll
+0x74da0000 - 0x74e7b000 	C:\windows\SYSTEM32\WINHTTP.dll
+0x71160000 - 0x7121f000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\msvcr100.dll
+0x70db0000 - 0x71154000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\client\jvm.dll
+0x77580000 - 0x77586000 	C:\windows\System32\PSAPI.DLL
+0x74280000 - 0x742b3000 	C:\windows\SYSTEM32\WINMM.dll
+0x71dd0000 - 0x71dd8000 	C:\windows\SYSTEM32\WSOCK32.dll
+0x767b0000 - 0x76810000 	C:\windows\System32\WS2_32.dll
+0x71dc0000 - 0x71dcc000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\verify.dll
+0x71d90000 - 0x71db1000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\java.dll
+0x71d70000 - 0x71d83000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\zip.dll
+0x75630000 - 0x75c3e000 	C:\windows\System32\SHELL32.dll
+0x76dc0000 - 0x76ec2000 	C:\windows\System32\wintypes.dll
+0x753a0000 - 0x75626000 	C:\windows\System32\combase.dll
+0x74610000 - 0x74ce2000 	C:\windows\SYSTEM32\windows.storage.dll
+0x77300000 - 0x773cb000 	C:\windows\System32\SHCORE.dll
+0x75280000 - 0x752d4000 	C:\windows\System32\shlwapi.dll
+0x74390000 - 0x743b2000 	C:\windows\SYSTEM32\profapi.dll
+0x6f7b0000 - 0x6f7d5000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\prism_d3d.dll
+0x6c320000 - 0x6c49d000 	C:\windows\system32\d3d9.dll
+0x6f3f0000 - 0x6f41b000 	C:\windows\SYSTEM32\dwmapi.dll
+0x73ad0000 - 0x73ad8000 	C:\windows\SYSTEM32\VERSION.dll
+0x6d140000 - 0x6d179000 	C:\windows\SYSTEM32\dxcore.dll
+0x74d10000 - 0x74d93000 	C:\windows\system32\uxtheme.dll
+0x6f530000 - 0x6f5cb000 	C:\windows\SYSTEM32\d3d9on12.dll
+0x6d1e0000 - 0x6d2df000 	C:\windows\SYSTEM32\dxgi.dll
+0x6f790000 - 0x6f7ac000 	C:\windows\SYSTEM32\d3d12.dll
+0x6d180000 - 0x6d1ce000 	C:\windows\SYSTEM32\directxdatabasehelper.dll
+0x74cf0000 - 0x74d04000 	C:\windows\SYSTEM32\kernel.appcore.dll
+0x74340000 - 0x74383000 	C:\windows\SYSTEM32\cfgmgr32.dll
+0x76400000 - 0x76469000 	C:\windows\System32\bcryptPrimitives.dll
+0x6c100000 - 0x6c312000 	C:\windows\SYSTEM32\D3D12Core.dll
+0x6f510000 - 0x6f52d000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\igd12umd32.dll
+0x6b030000 - 0x6c100000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\igd12um32xel.dll
+0x77470000 - 0x77577000 	C:\windows\System32\CRYPT32.dll
+0x75e20000 - 0x75f78000 	C:\windows\System32\ole32.dll
+0x71c70000 - 0x71c8a000 	C:\windows\SYSTEM32\bcrypt.dll
+0x6f480000 - 0x6f508000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\IntelControlLib32.dll
+0x6acf0000 - 0x6b027000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\igdgmm32.dll
+0x66ea0000 - 0x6ace9000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\igc32.dll
+0x66e70000 - 0x66e91000 	C:\windows\SYSTEM32\D3DSCache.dll
+0x75130000 - 0x7514f000 	C:\windows\SYSTEM32\USERENV.dll
+0x66bd0000 - 0x66e6a000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\igd12dxva32.dll
+0x775f0000 - 0x77694000 	C:\windows\System32\OLEAUT32.dll
+0x76820000 - 0x76c6f000 	C:\windows\System32\SETUPAPI.dll
+0x65960000 - 0x66bc6000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\igddxvacommon32.dll
+0x64150000 - 0x65955000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\media_bin_32.dll
+0x64130000 - 0x64150000 	C:\windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_64dc54263337697d\igdinfo32.dll
+0x640f0000 - 0x64126000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\glass.dll
+0x766f0000 - 0x767aa000 	C:\windows\System32\COMDLG32.dll
+0x76ca0000 - 0x76dba000 	C:\windows\System32\MSCTF.dll
+0x640d0000 - 0x640e1000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\javafx_font.dll
+0x6f9f0000 - 0x6fc05000 	C:\windows\SYSTEM32\dwrite.dll
+0x76080000 - 0x76101000 	C:\windows\System32\clbcatq.dll
+0x6fff0000 - 0x701d8000 	C:\windows\SYSTEM32\WindowsCodecs.dll
+0x6fe00000 - 0x6fe4c000 	C:\windows\system32\dataexchange.dll
+0x6fc10000 - 0x6fdee000 	C:\windows\system32\twinapi.appcore.dll
+0x640a0000 - 0x640c6000 	C:\Program Files (x86)\Common Files\Microsoft Shared\Ink\rtscom.dll
+0x70ae0000 - 0x70be7000 	C:\windows\SYSTEM32\textinputframework.dll
+0x70a00000 - 0x70adc000 	C:\windows\SYSTEM32\CoreMessaging.dll
+0x70760000 - 0x709f2000 	C:\windows\SYSTEM32\CoreUIComponents.dll
+0x71c60000 - 0x71c6b000 	C:\windows\SYSTEM32\CRYPTBASE.DLL
+0x63cf0000 - 0x63e11000 	C:\windows\SYSTEM32\dxilconv.dll
+0x6f780000 - 0x6f78e000 	C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\jdk\jre\bin\prism_common.dll
+0x6d2f0000 - 0x6d802000 	C:\windows\SYSTEM32\d2d1.dll
+0x6cf40000 - 0x6d135000 	C:\windows\SYSTEM32\d3d11.dll
+0x6c870000 - 0x6cf33000 	C:\windows\SYSTEM32\D3D10Warp.dll
+
+VM Arguments:
+jvm_args: -Xmx1024m -Dfile.encoding=Cp1252 
+java_command: application.Main
+java_class_path (initial): C:\Users\elsad\OneDrive\Desktop\Milestone03\JackarooV3\bin;C:\Users\elsad\OneDrive\Desktop\university\programming.ii\Eclipse JavaFX\plugins\org.eclipse.fx.ide.css.jfx8_1.1.0.201411050807.jar
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 186 Stepping 3, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 8.1 , 64 bit Build 9600 
+
+CPU:total 12 (6 cores per cpu, 2 threads per core) family 6 model 186 stepping 3, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2
+
+Memory: 4k page, physical 16412428k(5528564k free), swap 42626828k(18162404k free)
+
+vm_info: Java HotSpot(TM) Client VM (25.31-b07) for windows-x86 JRE (1.8.0_31-b13), built on Dec 17 2014 20:46:12 by "java_re" with MS VC++ 10.0 (VS2010)
+
+time: Sat May 17 10:24:19 2025
+elapsed time: 12 seconds (0d 0h 0m 12s)
+

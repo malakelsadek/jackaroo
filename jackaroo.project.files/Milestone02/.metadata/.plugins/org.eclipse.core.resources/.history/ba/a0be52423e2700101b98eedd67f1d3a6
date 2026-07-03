@@ -1,0 +1,68 @@
+package model.card.standard;
+
+import java.util.ArrayList;
+
+import model.player.Marble;
+import model.player.Player;
+import engine.Game;
+import engine.GameManager;
+import engine.board.BoardManager;
+import exception.ActionException;
+import exception.GameException;
+import exception.IllegalMovementException;
+import exception.InvalidCardException;
+import exception.InvalidMarbleException;
+import exception.SplitOutOfRangeException;
+
+public class Seven extends Standard {
+
+	public Seven(String name, String description,  Suit suit, BoardManager boardManager,
+			GameManager gameManager) {
+		super(name, description, 7, suit, boardManager, gameManager);
+		// TODO Auto-generated constructor stub
+	}
+
+	/*@Override
+	public boolean validateMarbleSize(ArrayList<Marble> marbles) {
+	    return (marbles != null && marbles.size() == 2); // Requires exactly 2 marbles
+	}*/
+	@Override
+	public boolean validateMarbleColours(ArrayList<Marble> marbles) {
+	    return (marbles != null && marbles.size() == 2 && marbles.get(0).getColour().equals(gameManager.getActivePlayerColour()) 
+	            && marbles.get(1).getColour().equals(gameManager.getActivePlayerColour()));
+	}
+	
+	@Override
+	public boolean validateMarbleSize(ArrayList<Marble> marbles) {
+		return marbles.size() == 2 || marbles.size()== 1 || marbles == null;
+	}
+
+	@Override
+	public void act(ArrayList<Marble> marbles) throws ActionException,InvalidMarbleException {
+		int splitDistance=getBoardManager().getSplitDistance();
+		
+		if(marbles.size()== 2) {
+			try{
+				if(splitDistance > 6 || splitDistance <= 0) {
+					throw new SplitOutOfRangeException("Splitting distance is not correct");
+				}
+			
+				getBoardManager().moveBy(marbles.get(0),splitDistance,false);
+				getBoardManager().moveBy(marbles.get(1),7-splitDistance,false);
+			
+			} catch(SplitOutOfRangeException e) {
+				throw new InvalidMarbleException("failed move marbles according to the split distance rule");
+			}
+		} else {
+			try{
+			     getBoardManager().moveBy(marbles.get(0), 7, false);
+			}
+			 catch(IllegalMovementException e) {
+				 throw new IllegalMovementException("Can not move the marble forward");
+			}
+		}
+	}
+	
+	
+
+}

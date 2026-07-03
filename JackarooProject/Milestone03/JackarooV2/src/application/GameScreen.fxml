@@ -1,0 +1,1332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane style="-fx-background-color: #cfc3b2;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.GameScreenController">
+   <children>
+      <Pane fx:id="deselectAll" prefHeight="794.0" prefWidth="1257.0" styleClass="style.css">
+         <children>
+            <ImageView fitHeight="652.0" fitWidth="743.0" layoutX="304.0" layoutY="71.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../Jackaroo%20Board.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="greenLabel" layoutX="200.0" layoutY="136.0" text="GREEN">
+               <font>
+                  <Font name="Impact" size="20.0" />
+               </font>
+            </Label>
+            <Label fx:id="yellowLabel" layoutX="746.0" layoutY="26.0" text="YELLOW">
+               <font>
+                  <Font name="Impact" size="20.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="96.0" fitWidth="90.0" layoutX="358.0" layoutY="662.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.player.icons/human.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="playerName" layoutX="362.0" layoutY="752.0" prefHeight="30.0" prefWidth="83.0">
+               <font>
+                  <Font name="Impact" size="24.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="96.0" fitWidth="90.0" layoutX="250.0" layoutY="136.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.player.icons/cpu.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="96.0" fitWidth="90.0" layoutX="918.0" layoutY="568.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.player.icons/cpu.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="96.0" fitWidth="90.0" layoutX="803.0" layoutY="26.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.player.icons/cpu.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="c0" layoutX="573.0" layoutY="604.0" mnemonicParsing="false" opacity="0.0" prefHeight="17.0" prefWidth="18.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font></Button>
+            <Button fx:id="c1" layoutX="573.0" layoutY="582.0" mnemonicParsing="false" opacity="0.0" prefHeight="17.0" prefWidth="18.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c2" layoutX="573.0" layoutY="558.0" mnemonicParsing="false" opacity="0.0" prefHeight="17.0" prefWidth="18.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c3" layoutX="574.0" layoutY="536.0" mnemonicParsing="false" opacity="0.0" prefHeight="15.0" prefWidth="16.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c4" layoutX="574.0" layoutY="512.0" mnemonicParsing="false" opacity="0.0" prefHeight="15.0" prefWidth="16.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c5" layoutX="575.0" layoutY="490.0" mnemonicParsing="false" opacity="0.0" prefHeight="15.0" prefWidth="16.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c6" layoutX="552.0" layoutY="489.0" mnemonicParsing="false" opacity="0.0" prefHeight="15.0" prefWidth="16.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c7" layoutX="530.0" layoutY="489.0" mnemonicParsing="false" opacity="0.0" prefHeight="15.0" prefWidth="16.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c8" layoutX="515.0" layoutY="504.0" mnemonicParsing="false" opacity="0.0" prefHeight="14.0" prefWidth="14.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c9" layoutX="499.0" layoutY="519.0" mnemonicParsing="false" opacity="0.0" prefHeight="14.0" prefWidth="14.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c10" layoutX="482.0" layoutY="533.0" mnemonicParsing="false" opacity="0.0" prefHeight="15.0" prefWidth="16.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c11" layoutX="468.0" layoutY="517.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="14.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c12" layoutX="482.0" layoutY="501.0" mnemonicParsing="false" opacity="0.0" prefHeight="15.0" prefWidth="16.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c13" layoutX="501.0" layoutY="488.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c14" layoutX="516.0" layoutY="473.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c15" layoutX="515.0" layoutY="449.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c16" layoutX="515.0" layoutY="426.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c17" layoutX="493.0" layoutY="425.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c18" layoutX="470.0" layoutY="426.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c19" layoutX="447.0" layoutY="427.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c20" layoutX="424.0" layoutY="426.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c21" layoutX="401.0" layoutY="425.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c22" layoutX="401.0" layoutY="404.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c23" layoutX="401.0" layoutY="380.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c24" layoutX="401.0" layoutY="358.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c25" layoutX="401.0" layoutY="335.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c26" layoutX="424.0" layoutY="335.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c27" layoutX="446.0" layoutY="335.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c28" layoutX="469.0" layoutY="334.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c29" layoutX="493.0" layoutY="335.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c30" layoutX="515.0" layoutY="335.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c31" layoutX="516.0" layoutY="312.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c32" layoutX="517.0" layoutY="290.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c33" layoutX="503.0" layoutY="276.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c34" layoutX="489.0" layoutY="258.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c35" layoutX="472.0" layoutY="243.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c36" layoutX="488.0" layoutY="228.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c37" layoutX="505.0" layoutY="243.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c38" layoutX="516.0" layoutY="259.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c39" layoutX="534.0" layoutY="274.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c40" layoutX="555.0" layoutY="273.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c41" layoutX="578.0" layoutY="273.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c42" layoutX="579.0" layoutY="252.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c43" layoutX="580.0" layoutY="228.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c44" layoutX="580.0" layoutY="205.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c45" layoutX="581.0" layoutY="183.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c46" layoutX="580.0" layoutY="160.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c47" layoutX="603.0" layoutY="161.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c48" layoutX="625.0" layoutY="159.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c49" layoutX="650.0" layoutY="160.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c50" layoutX="672.0" layoutY="160.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c51" layoutX="673.0" layoutY="184.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c52" layoutX="671.0" layoutY="206.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c53" layoutX="671.0" layoutY="229.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c54" layoutX="672.0" layoutY="252.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c55" layoutX="672.0" layoutY="275.0" mnemonicParsing="false" opacity="0.0" prefHeight="13.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c56" layoutX="693.0" layoutY="275.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c57" layoutX="717.0" layoutY="276.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c58" layoutX="732.0" layoutY="261.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c59" layoutX="747.0" layoutY="248.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c60" layoutX="763.0" layoutY="231.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c61" layoutX="780.0" layoutY="250.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c62" layoutX="763.0" layoutY="264.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c63" layoutX="747.0" layoutY="277.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c64" layoutX="732.0" layoutY="295.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c65" layoutX="732.0" layoutY="317.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c66" layoutX="732.0" layoutY="341.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c67" layoutX="753.0" layoutY="338.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c68" layoutX="776.0" layoutY="339.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c69" layoutX="799.0" layoutY="339.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c70" layoutX="822.0" layoutY="340.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c71" layoutX="845.0" layoutY="339.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c72" layoutX="845.0" layoutY="363.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c73" layoutX="845.0" layoutY="384.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c74" layoutX="844.0" layoutY="408.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c75" layoutX="846.0" layoutY="432.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c76" layoutX="822.0" layoutY="433.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c98" layoutX="621.0" layoutY="607.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c77" layoutX="799.0" layoutY="431.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c78" layoutX="777.0" layoutY="432.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c79" layoutX="755.0" layoutY="431.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c80" layoutX="731.0" layoutY="432.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c81" layoutX="730.0" layoutY="453.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c82" layoutX="730.0" layoutY="476.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c83" layoutX="744.0" layoutY="489.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c84" layoutX="759.0" layoutY="508.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c85" layoutX="773.0" layoutY="521.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c86" layoutX="758.0" layoutY="540.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c87" layoutX="743.0" layoutY="523.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c88" layoutX="728.0" layoutY="507.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c89" layoutX="711.0" layoutY="491.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c90" layoutX="689.0" layoutY="492.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c91" layoutX="667.0" layoutY="491.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c92" layoutX="667.0" layoutY="514.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c93" layoutX="667.0" layoutY="537.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c94" layoutX="667.0" layoutY="563.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c95" layoutX="666.0" layoutY="585.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c96" layoutX="668.0" layoutY="607.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c97" layoutX="642.0" layoutY="607.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <Button fx:id="c99" layoutX="598.0" layoutY="606.0" mnemonicParsing="false" opacity="0.0" prefHeight="11.0" prefWidth="12.0" text=" " textFill="TRANSPARENT">
+               <font>
+                  <Font size="1.0" />
+               </font>
+            </Button>
+            <ImageView fx:id="i0" fitHeight="17.0" fitWidth="18.0" layoutX="574.0" layoutY="604.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i1" fitHeight="17.0" fitWidth="18.0" layoutX="574.0" layoutY="581.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i2" fitHeight="17.0" fitWidth="18.0" layoutX="574.0" layoutY="558.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i3" fitHeight="17.0" fitWidth="18.0" layoutX="574.0" layoutY="535.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i4" fitHeight="17.0" fitWidth="18.0" layoutX="573.0" layoutY="512.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i5" fitHeight="17.0" fitWidth="18.0" layoutX="574.0" layoutY="490.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i6" fitHeight="17.0" fitWidth="18.0" layoutX="551.0" layoutY="490.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i7" fitHeight="17.0" fitWidth="18.0" layoutX="529.0" layoutY="489.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i8" fitHeight="17.0" fitWidth="18.0" layoutX="515.0" layoutY="503.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i9" fitHeight="17.0" fitWidth="18.0" layoutX="498.0" layoutY="517.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i10" fitHeight="17.0" fitWidth="18.0" layoutX="482.0" layoutY="531.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i11" fitHeight="17.0" fitWidth="18.0" layoutX="465.0" layoutY="516.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i12" fitHeight="17.0" fitWidth="18.0" layoutX="483.0" layoutY="500.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i13" fitHeight="17.0" fitWidth="18.0" layoutX="499.0" layoutY="486.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i14" fitHeight="17.0" fitWidth="18.0" layoutX="513.0" layoutY="470.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i15" fitHeight="17.0" fitWidth="18.0" layoutX="512.0" layoutY="448.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i16" fitHeight="17.0" fitWidth="18.0" layoutX="513.0" layoutY="424.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i17" fitHeight="17.0" fitWidth="18.0" layoutX="491.0" layoutY="425.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i18" fitHeight="17.0" fitWidth="18.0" layoutX="468.0" layoutY="424.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i19" fitHeight="17.0" fitWidth="18.0" layoutX="444.0" layoutY="424.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i20" fitHeight="17.0" fitWidth="18.0" layoutX="420.0" layoutY="424.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i21" fitHeight="17.0" fitWidth="18.0" layoutX="398.0" layoutY="425.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i22" fitHeight="17.0" fitWidth="18.0" layoutX="397.0" layoutY="401.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i23" fitHeight="17.0" fitWidth="18.0" layoutX="397.0" layoutY="378.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i24" fitHeight="17.0" fitWidth="18.0" layoutX="399.0" layoutY="354.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i25" fitHeight="17.0" fitWidth="18.0" layoutX="398.0" layoutY="333.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i26" fitHeight="17.0" fitWidth="18.0" layoutX="422.0" layoutY="332.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i27" fitHeight="17.0" fitWidth="18.0" layoutX="444.0" layoutY="333.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i28" fitHeight="17.0" fitWidth="18.0" layoutX="467.0" layoutY="332.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i29" fitHeight="17.0" fitWidth="18.0" layoutX="491.0" layoutY="332.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i30" fitHeight="17.0" fitWidth="18.0" layoutX="513.0" layoutY="332.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i31" fitHeight="17.0" fitWidth="18.0" layoutX="514.0" layoutY="310.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i32" fitHeight="17.0" fitWidth="18.0" layoutX="514.0" layoutY="289.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i33" fitHeight="17.0" fitWidth="18.0" layoutX="499.0" layoutY="273.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i34" fitHeight="17.0" fitWidth="18.0" layoutX="487.0" layoutY="257.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i35" fitHeight="17.0" fitWidth="18.0" layoutX="471.0" layoutY="242.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i36" fitHeight="17.0" fitWidth="18.0" layoutX="487.0" layoutY="225.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i37" fitHeight="17.0" fitWidth="18.0" layoutX="502.0" layoutY="241.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i38" fitHeight="17.0" fitWidth="18.0" layoutX="516.0" layoutY="257.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i39" fitHeight="17.0" fitWidth="18.0" layoutX="531.0" layoutY="272.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i40" fitHeight="17.0" fitWidth="18.0" layoutX="555.0" layoutY="271.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i41" fitHeight="17.0" fitWidth="18.0" layoutX="577.0" layoutY="272.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+                        <ImageView fx:id="i42" fitHeight="17.0" fitWidth="18.0" layoutX="578.0" layoutY="251.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i43" fitHeight="17.0" fitWidth="18.0" layoutX="579.0" layoutY="227.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i44" fitHeight="17.0" fitWidth="18.0" layoutX="579.0" layoutY="204.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i45" fitHeight="17.0" fitWidth="18.0" layoutX="578.0" layoutY="182.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i46" fitHeight="17.0" fitWidth="18.0" layoutX="579.0" layoutY="159.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i47" fitHeight="17.0" fitWidth="18.0" layoutX="601.0" layoutY="158.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i48" fitHeight="17.0" fitWidth="18.0" layoutX="624.0" layoutY="158.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i49" fitHeight="17.0" fitWidth="18.0" layoutX="648.0" layoutY="158.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i50" fitHeight="17.0" fitWidth="18.0" layoutX="670.0" layoutY="157.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i51" fitHeight="17.0" fitWidth="18.0" layoutX="669.0" layoutY="181.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i52" fitHeight="17.0" fitWidth="18.0" layoutX="670.0" layoutY="205.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i53" fitHeight="17.0" fitWidth="18.0" layoutX="669.0" layoutY="227.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i54" fitHeight="17.0" fitWidth="18.0" layoutX="669.0" layoutY="249.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i55" fitHeight="17.0" fitWidth="18.0" layoutX="670.0" layoutY="272.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i56" fitHeight="17.0" fitWidth="18.0" layoutX="692.0" layoutY="274.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i57" fitHeight="17.0" fitWidth="18.0" layoutX="713.0" layoutY="272.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i58" fitHeight="17.0" fitWidth="18.0" layoutX="728.0" layoutY="259.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i59" fitHeight="17.0" fitWidth="18.0" layoutX="746.0" layoutY="245.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i60" fitHeight="17.0" fitWidth="18.0" layoutX="762.0" layoutY="230.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i61" fitHeight="17.0" fitWidth="18.0" layoutX="776.0" layoutY="245.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i62" fitHeight="17.0" fitWidth="18.0" layoutX="761.0" layoutY="260.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i63" fitHeight="17.0" fitWidth="18.0" layoutX="746.0" layoutY="276.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i64" fitHeight="17.0" fitWidth="18.0" layoutX="731.0" layoutY="291.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i65" fitHeight="17.0" fitWidth="18.0" layoutX="731.0" layoutY="313.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i66" fitHeight="17.0" fitWidth="18.0" layoutX="730.0" layoutY="337.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i67" fitHeight="17.0" fitWidth="18.0" layoutX="752.0" layoutY="337.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i68" fitHeight="17.0" fitWidth="18.0" layoutX="775.0" layoutY="338.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i69" fitHeight="17.0" fitWidth="18.0" layoutX="798.0" layoutY="338.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i70" fitHeight="17.0" fitWidth="18.0" layoutX="821.0" layoutY="336.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i71" fitHeight="17.0" fitWidth="18.0" layoutX="843.0" layoutY="337.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i72" fitHeight="17.0" fitWidth="18.0" layoutX="843.0" layoutY="359.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i73" fitHeight="17.0" fitWidth="18.0" layoutX="844.0" layoutY="383.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i74" fitHeight="17.0" fitWidth="18.0" layoutX="844.0" layoutY="406.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i75" fitHeight="17.0" fitWidth="18.0" layoutX="843.0" layoutY="428.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i76" fitHeight="17.0" fitWidth="18.0" layoutX="820.0" layoutY="428.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i77" fitHeight="17.0" fitWidth="18.0" layoutX="798.0" layoutY="429.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i78" fitHeight="17.0" fitWidth="18.0" layoutX="774.0" layoutY="428.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i79" fitHeight="17.0" fitWidth="18.0" layoutX="752.0" layoutY="427.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i80" fitHeight="17.0" fitWidth="18.0" layoutX="729.0" layoutY="427.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i81" fitHeight="17.0" fitWidth="18.0" layoutX="729.0" layoutY="450.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i82" fitHeight="17.0" fitWidth="18.0" layoutX="729.0" layoutY="472.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i83" fitHeight="17.0" fitWidth="18.0" layoutX="743.0" layoutY="488.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i84" fitHeight="17.0" fitWidth="18.0" layoutX="756.0" layoutY="504.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i85" fitHeight="15.0" fitWidth="16.0" layoutX="772.0" layoutY="521.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i86" fitHeight="17.0" fitWidth="18.0" layoutX="755.0" layoutY="535.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i87" fitHeight="17.0" fitWidth="18.0" layoutX="740.0" layoutY="519.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i88" fitHeight="17.0" fitWidth="18.0" layoutX="727.0" layoutY="504.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i89" fitHeight="17.0" fitWidth="18.0" layoutX="710.0" layoutY="490.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i90" fitHeight="17.0" fitWidth="18.0" layoutX="687.0" layoutY="489.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i91" fitHeight="17.0" fitWidth="18.0" layoutX="666.0" layoutY="490.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i92" fitHeight="17.0" fitWidth="18.0" layoutX="666.0" layoutY="513.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i93" fitHeight="17.0" fitWidth="18.0" layoutX="666.0" layoutY="536.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i94" fitHeight="17.0" fitWidth="18.0" layoutX="666.0" layoutY="558.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i95" fitHeight="17.0" fitWidth="18.0" layoutX="665.0" layoutY="582.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i96" fitHeight="17.0" fitWidth="18.0" layoutX="666.0" layoutY="604.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i97" fitHeight="17.0" fitWidth="18.0" layoutX="642.0" layoutY="604.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i98" fitHeight="17.0" fitWidth="18.0" layoutX="620.0" layoutY="604.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="i99" fitHeight="17.0" fitWidth="18.0" layoutX="597.0" layoutY="605.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../empty.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="hri0" fitHeight="17.0" fitWidth="18.0" layoutX="522.0" layoutY="568.0" pickOnBounds="true" preserveRatio="true">
+				<image>
+        			<Image url="@../../../../empty.png" />
+    			</image>
+					</ImageView>
+			<ImageView fx:id="hri1" fitHeight="17.0" fitWidth="18.0" layoutX="538.0" layoutY="584.0" pickOnBounds="true" preserveRatio="true">
+    			<image>
+        			<Image url="@../../../../empty.png" />
+    			</image>
+			</ImageView>
+			<ImageView fx:id="hri2" fitHeight="17.0" fitWidth="18.0" layoutX="521.0" layoutY="600.0" pickOnBounds="true" preserveRatio="true">
+    			<image>
+    			    <Image url="@../../../../empty.png" />
+   				</image>
+			</ImageView>
+			<ImageView fx:id="hri3" fitHeight="17.0" fitWidth="18.0" layoutX="505.0" layoutY="584.0" pickOnBounds="true" preserveRatio="true">
+    			<image>
+        			<Image url="@../../../../empty.png" />
+    			</image>
+			</ImageView>
+
+			<ImageView fx:id="hgi0" fitHeight="17.0" fitWidth="18.0" layoutX="414.0" layoutY="266.0" pickOnBounds="true" preserveRatio="true">
+    			<image>
+        			<Image url="@../../../../empty.png" />
+    			</image>
+			</ImageView>
+			<ImageView fx:id="hgi1" fitHeight="17.0" fitWidth="18.0" layoutX="429.0" layoutY="282.0" pickOnBounds="true" preserveRatio="true">
+    			<image>
+        			<Image url="@../../../../empty.png" />
+    			</image>
+			</ImageView>
+			<ImageView fx:id="hgi2" fitHeight="17.0" fitWidth="18.0" layoutX="413.0" layoutY="298.0" pickOnBounds="true" preserveRatio="true">
+    			<image>
+       				 <Image url="@../../../../empty.png" />
+    			</image>
+			</ImageView>
+			<ImageView fx:id="hgi3" fitHeight="17.0" fitWidth="18.0" layoutX="398.0" layoutY="282.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+
+<ImageView fx:id="hyi0" fitHeight="17.0" fitWidth="18.0" layoutX="725.0" layoutY="159.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="hyi1" fitHeight="17.0" fitWidth="18.0" layoutX="742.0" layoutY="176.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="hyi2" fitHeight="17.0" fitWidth="18.0" layoutX="726.0" layoutY="192.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="hyi3" fitHeight="17.0" fitWidth="18.0" layoutX="709.0" layoutY="176.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+
+<ImageView fx:id="hbi0" fitHeight="17.0" fitWidth="18.0" layoutX="825.0" layoutY="465.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="hbi1" fitHeight="17.0" fitWidth="18.0" layoutX="840.0" layoutY="482.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="hbi2" fitHeight="17.0" fitWidth="18.0" layoutX="826.0" layoutY="496.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="hbi3" fitHeight="17.0" fitWidth="18.0" layoutX="809.0" layoutY="481.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+
+<ImageView fx:id="sri0" fitHeight="17.0" fitWidth="18.0" layoutX="619.0" layoutY="582.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sri1" fitHeight="17.0" fitWidth="18.0" layoutX="620.0" layoutY="558.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sri2" fitHeight="17.0" fitWidth="18.0" layoutX="620.0" layoutY="536.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sri3" fitHeight="17.0" fitWidth="18.0" layoutX="619.0" layoutY="512.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+
+<!-- Adding missing ImageViews for sg buttons -->
+<ImageView fx:id="sgi0" fitHeight="17.0" fitWidth="18.0" layoutX="421.0" layoutY="379.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sgi1" fitHeight="17.0" fitWidth="18.0" layoutX="444.0" layoutY="378.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sgi2" fitHeight="17.0" fitWidth="18.0" layoutX="467.0" layoutY="378.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sgi3" fitHeight="17.0" fitWidth="18.0" layoutX="490.0" layoutY="378.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+
+<!-- Adding missing ImageViews for sy buttons -->
+<ImageView fx:id="syi0" fitHeight="17.0" fitWidth="18.0" layoutX="624.0" layoutY="180.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="syi1" fitHeight="17.0" fitWidth="18.0" layoutX="625.0" layoutY="203.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="syi2" fitHeight="17.0" fitWidth="18.0" layoutX="624.0" layoutY="226.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="syi3" fitHeight="17.0" fitWidth="18.0" layoutX="624.0" layoutY="250.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+
+<!-- Adding missing ImageViews for sb buttons -->
+<ImageView fx:id="sbi0" fitHeight="17.0" fitWidth="18.0" layoutX="820.0" layoutY="382.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sbi1" fitHeight="17.0" fitWidth="18.0" layoutX="797.0" layoutY="382.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sbi2" fitHeight="17.0" fitWidth="18.0" layoutX="775.0" layoutY="383.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+<ImageView fx:id="sbi3" fitHeight="17.0" fitWidth="18.0" layoutX="752.0" layoutY="382.0" pickOnBounds="true" preserveRatio="true">
+    <image>
+        <Image url="@../../../../empty.png" />
+    </image>
+</ImageView>
+            <Button fx:id="undo" layoutX="1065.0" layoutY="71.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="140.0" style="-fx-background-color: #665847; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 16;" text="Deselect all" textOverrun="WORD_ELLIPSIS">
+               <font>
+                  <Font name="Segoe UI Black" size="19.0" />
+               </font>
+            </Button>
+            <Label fx:id="blueLabel" layoutX="1008.0" layoutY="569.0" text="BLUE">
+               <font>
+                  <Font name="Impact" size="20.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="cardslot0" fitHeight="96.0" fitWidth="75.0" layoutX="476.0" layoutY="673.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="cardslot1" fitHeight="96.0" fitWidth="75.0" layoutX="561.0" layoutY="686.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="cardslot2" fitHeight="96.0" fitWidth="75.0" layoutX="641.0" layoutY="660.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="cardslot3" fitHeight="96.0" fitWidth="75.0" layoutX="721.0" layoutY="686.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="cardslot0button" layoutX="482.0" layoutY="680.0" mnemonicParsing="false" opacity="0.0" prefHeight="80.0" prefWidth="60.0" text=" " />
+            <Button fx:id="cardslot1button" layoutX="568.0" layoutY="693.0" mnemonicParsing="false" opacity="0.0" prefHeight="80.0" prefWidth="60.0" text=" " />
+            <Button fx:id="cardslot2button" layoutX="649.0" layoutY="667.0" mnemonicParsing="false" opacity="0.0" prefHeight="80.0" prefWidth="60.0" text=" " />
+            <Button fx:id="cardslot3button" layoutX="730.0" layoutY="693.0" mnemonicParsing="false" opacity="0.0" prefHeight="80.0" prefWidth="60.0" text=" " />
+            <Button fx:id="endTurnButton" layoutX="1065.0" layoutY="159.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="140.0" style="-fx-background-color: #665847; -fx-background-radius: 20; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 16;" text="End turn" textOverrun="WORD_ELLIPSIS">
+               <font>
+                  <Font name="Segoe UI Black" size="19.0" />
+               </font>
+            </Button>
+            <Label fx:id="turnLabel" layoutX="49.0" layoutY="50.0" prefHeight="47.0" prefWidth="201.0" text="Turn: ">
+               <font>
+                  <Font name="Impact" size="24.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="green4" fitHeight="90.0" fitWidth="98.0" layoutX="242.0" layoutY="356.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="yellow4" fitHeight="96.0" fitWidth="75.0" layoutX="664.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="yellow3" fitHeight="96.0" fitWidth="75.0" layoutX="617.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="yellow2" fitHeight="96.0" fitWidth="75.0" layoutX="573.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="yellow1" fitHeight="96.0" fitWidth="75.0" layoutX="524.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="green3" fitHeight="90.0" fitWidth="98.0" layoutX="242.0" layoutY="316.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="green2" fitHeight="90.0" fitWidth="98.0" layoutX="242.0" layoutY="284.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="green1" fitHeight="90.0" fitWidth="98.0" layoutX="242.0" layoutY="246.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="blue4" fitHeight="90.0" fitWidth="98.0" layoutX="914.0" layoutY="349.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="blue3" fitHeight="90.0" fitWidth="98.0" layoutX="914.0" layoutY="390.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="blue2" fitHeight="90.0" fitWidth="98.0" layoutX="914.0" layoutY="433.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="blue1" fitHeight="90.0" fitWidth="98.0" layoutX="914.0" layoutY="470.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../jackaroo.cards/emptyCard2.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="firePit" fitHeight="105.0" fitWidth="90.0" layoutX="585.0" layoutY="340.0" pickOnBounds="true" preserveRatio="true" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

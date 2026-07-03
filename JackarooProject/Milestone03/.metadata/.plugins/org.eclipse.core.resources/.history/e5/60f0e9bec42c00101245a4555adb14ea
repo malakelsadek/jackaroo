@@ -1,0 +1,50 @@
+package application;
+
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
+import javafx.scene.control.TextField;
+import javafx.scene.control.Label;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
+
+import java.io.IOException;
+
+public class StartScreenController {
+
+    @FXML
+    private TextField playerNameField; // TextField for player name
+    @FXML
+    private Label errorLabel; // Label to display error messages (if any)
+
+    @FXML
+    public void handleStartGame(ActionEvent event) {
+        String playerName = playerNameField.getText().trim();
+
+        // Check if the player has entered a name
+        if (playerName.isEmpty()) {
+            errorLabel.setText("Please enter your name!"); // Display error message
+        } else {
+            errorLabel.setText(""); // Clear error message
+
+            // Start the game and switch to the Game Screen
+            try {
+                // Load the GameScreen.fxml file
+                FXMLLoader loader = new FXMLLoader(getClass().getResource("/path/to/GameScreen.fxml"));
+                Parent root = loader.load();
+
+                // Get the controller of the GameScreen and pass the player name to it
+                GameScreenController gameController = loader.getController();
+                //gameController.setPlayerName(playerName);
+
+                // Switch to the GameScreen scene
+                Stage stage = (Stage) playerNameField.getScene().getWindow();
+                stage.setScene(new Scene(root));
+
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        }
+    }
+}

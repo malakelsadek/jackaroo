@@ -1,0 +1,225 @@
+package model.player;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import engine.board.BoardManager;
+import exception.GameException;
+import exception.InvalidCardException;
+import exception.InvalidMarbleException;
+import model.Colour;
+import model.card.Card;
+
+public class Player {
+
+	private final String name;
+	private final Colour colour;
+	private ArrayList<Card> hand;
+	private final ArrayList<Marble> marbles;
+	private Card selectedCard;
+	private final ArrayList<Marble> selectedMarbles;
+
+	public ArrayList<Card> getHand() {
+		return hand;
+	}
+
+	public void setHand(ArrayList<Card> hand) {
+		this.hand = hand;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public Colour getColour() {
+		return colour;
+	}
+
+	public ArrayList<Marble> getMarbles() {
+		return marbles;
+	}
+
+	public Card getSelectedCard() {
+		return selectedCard;
+	}
+
+	public Player(String name, Colour colour) {
+		this.name = name;
+		this.colour = colour;
+		hand = new ArrayList<Card>();
+		selectedMarbles = new ArrayList<Marble>();
+		marbles = new ArrayList<Marble>();
+
+		for (int i = 0; i < 4; i++) {
+			marbles.add(new Marble(colour));
+		}
+
+	}
+	
+	// methods
+	
+	public void regainMarble(Marble marble) {
+	    marbles.add(marble);
+	}
+	
+	public Marble getOneMarble() {
+	    if (!marbles.isEmpty()) {
+	        return marbles.get(0);
+	    } else {
+	        return null;
+	    }
+	}
+	
+	public void selectCard(Card card) throws InvalidCardException {
+	    boolean flag = false;
+
+	    for (int i = 0; i < hand.size(); i++) {
+	        if (hand.get(i).equals(card)) {
+	            selectedCard = card;
+	            flag = true;
+	        }
+	    }
+
+	    if (!flag) { // This ensures the exception is thrown only when no match is found
+	        throw new InvalidCardException();
+	    }
+	}
+	
+	public void selectMarble(Marble marble) throws InvalidMarbleException {
+	    if (selectedMarbles.size() >= 2) {
+	        throw new InvalidMarbleException();
+	    }
+	    selectedMarbles.add(marble);
+	}
+	
+	public void deselectAll() {
+	    selectedCard = null;
+	    selectedMarbles.clear();
+	}
+	
+	/*public void play() throws GameException {
+		
+		// PART 1: Initially, it checks if a card has been selected; if not, it throws an InvalidCardException.
+		if (selectedCard == null) {
+		    throw new InvalidCardException();
+		}
+
+		// PART 2: It then validates the number and color of the selected marbles are appropriate for the selected card; if not, it throws an InvalidMarbleException stating the reason. Upon passing all checks, the method allows the selected card to act with the selected marbles.
+		// Retrieve a list of actionable marbles from the board manager.
+		ArrayList<Marble> actionableMarbles = BoardManager.getActionableMarbles();
+
+		// Prepare a list to keep track of valid marble counts for the action.
+		ArrayList<Integer> counts = new ArrayList<>();
+		for (int i = 0; i < 3; i++) { // Check for 0 or 1 or 2 marbles to act upon.
+		    if (actionableMarbles.size() >= i) {
+		        ArrayList<Marble> testMarbles = new ArrayList<>();
+		        for (int j = 0; j < i; j++) {
+		            testMarbles.add(actionableMarbles.get(j));
+		        }
+
+		        // Validate the size of the marble group against the card's rules.
+		        if (getCard().validateMarbleSize(testMarbles)) {
+		            counts.add(i);
+		        }
+		    }
+		}
+
+		// Shuffle the counts to randomize the selection process.
+		Collections.shuffle(counts);
+
+		for (int i = 0; i < counts.size(); i++) {
+		    if (counts.get(i) == 0) {
+		        try {
+		            // Attempt to act with no marbles if the count is 0.
+		            getSelectedCard().act(new ArrayList<>());
+		            return; // Return after successful action.
+		        } catch (Exception e) {
+		            // Ignore exceptions and continue trying other possibilities.
+		        }
+		    } else if (counts.get(i) == 1) {
+		        // Attempt to act with one marble.
+		        ArrayList<Marble> toSend = new ArrayList<>();
+		        Collections.shuffle(actionableMarbles); // Shuffle marbles for random selection.
+		        for (Marble marble : actionableMarbles) {
+		            toSend.add(marble);
+		            if (card.validateMarbleColours(toSend)) {
+		                try {
+		                    getSelectedCard().act(toSend);
+		                    return; // Return after successful action.
+		                } catch (Exception e) {
+		                    // Throws exception with message
+		                }
+		            }
+		        }
+		    }
+		}
+
+	}*/
+	
+	public void play() throws GameException {
+
+	    // PART 1: Initially, it checks if a card has been selected; if not, it throws an InvalidCardException.
+	    if (selectedCard == null) {
+	        throw new InvalidCardException("No card selected.");
+	    }
+
+	    // PART 2: It then validates the number and color of the selected marbles are appropriate for the selected card.
+	    // Retrieve a list of actionable marbles from the board manager.
+	    ArrayList<Marble> actionableMarbles = getActionableMarblesFromBoardManager();
+
+	    // Prepare a list to keep track of valid marble counts for the action.
+	    ArrayList<Integer> counts = new ArrayList<>();
+	    for (int i = 0; i < 3; i++) { // Check for 0 or 1 or 2 marbles to act upon.
+	        if (actionableMarbles.size() >= i) {
+	            ArrayList<Marble> testMarbles = new ArrayList<>();
+	            for (int j = 0; j < i; j++) {
+	                testMarbles.add(actionableMarbles.get(j));
+	            }
+
+	            // Validate the size of the marble group against the card's rules.
+	            if (selectedCard.validateMarbleSize(testMarbles)) {
+	                counts.add(i);
+	            }
+	        }
+	    }
+
+	    // Shuffle the counts to randomize the selection process.
+	    Collections.shuffle(counts);
+
+	    for (int i = 0; i < counts.size(); i++) {
+	        if (counts.get(i) == 0) {
+	            try {
+	                // Attempt to act with no marbles if the count is 0.
+	                selectedCard.act(new ArrayList<>());
+	                return; // Return after successful action.
+	            } catch (Exception e) {
+	                // Ignore exceptions and continue trying other possibilities.
+	            }
+	        } else if (counts.get(i) == 1) {
+	            // Attempt to act with one marble.
+	            ArrayList<Marble> toSend = new ArrayList<>();
+	            Collections.shuffle(actionableMarbles); // Shuffle marbles for random selection.
+	            for (Marble marble : actionableMarbles) {
+	                toSend.add(marble);
+	                if (selectedCard.validateMarbleColours(toSend)) {
+	                    try {
+	                        selectedCard.act(toSend);
+	                        return; // Return after successful action.
+	                    } catch (Exception e) {
+	                        // Catch any exceptions here and log or re-throw
+	                    }
+	                }
+	            }
+	        }
+	    }
+	}
+
+	// Helper method to get actionable marbles from the board
+	private ArrayList<Marble> getActionableMarblesFromBoardManager() {
+	    // Assuming this method exists or you need to call the correct board manager method
+	    return boardManager.getActionableMarbles();
+	}
+
+	
+	
+
+}
